@@ -15,3 +15,16 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+## Firebase setup
+
+The Firebase API keys are not stored in this repo (the config files contain the placeholder `YOUR_GOOGLE_API_KEY`).
+To run the app, connect it to your own Firebase project:
+
+```
+dart pub global activate flutterfire_cli
+flutterfire configure
+```
+
+This regenerates `lib/firebase_options.dart`, `android/app/google-services.json` and `ios/Runner/GoogleService-Info.plist` with your keys.
+Do not commit those generated keys back to a public repo.
